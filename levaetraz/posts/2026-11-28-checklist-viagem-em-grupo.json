@@ -1,0 +1,19 @@
+{
+  "tipo": "conteudo",
+  "pilar": "turismo",
+  "layout": "carrossel",
+  "chip": "Dica de viagem",
+  "title": "Checklist para sua <em>viagem em grupo</em>",
+  "subtitle": "O que acertar antes da saída para todo mundo curtir sem imprevistos.",
+  "foto": "fotos/van-interior-corredor.jpg",
+  "slides": [
+    {"title": "Lista de passageiros", "text": "Nome e contato de cada pessoa em uma lista única. Ajuda na conferência na ida e na volta."},
+    {"title": "Ponto e horário de saída", "text": "Um local de encontro fácil de achar e um horário com folga para os atrasos de última hora."},
+    {"title": "Bagagem combinada", "text": "Avise antes quanto cada um pode levar. Assim o espaço do veículo é bem aproveitado."},
+    {"title": "Roteiro com paradas", "text": "Defina as paradas para descanso e refeição e compartilhe o roteiro com o grupo."},
+    {"title": "Um responsável pelo grupo", "text": "Uma pessoa faz a ponte com o motorista e mantém todos informados durante a viagem."}
+  ],
+  "cta": "Peça um orçamento sem compromisso",
+  "caption": "Vai viajar em grupo? Salve este checklist antes da saída.\n\nViagem em grupo boa começa antes de entrar no veículo. Alguns combinados simples evitam atraso, aperto e desencontro:\n\n✅ Lista de passageiros com nome e contato\n✅ Ponto de encontro e horário de saída com folga\n✅ Regra de bagagem combinada antes\n✅ Roteiro com as paradas para descanso e refeição\n✅ Uma pessoa responsável pela comunicação com o grupo\n\nCom isso resolvido, o grupo só precisa aproveitar o caminho.\n\nA Leva e Traz faz viagens em grupo saindo de São Paulo desde 1997, com van, micro-ônibus e ônibus. Peça um orçamento sem compromisso pelo link da bio ou em levaetraztransporte.com.br\n\n#viagememgrupo #excursao #turismo #alugueldevan #viagem #saopaulo #levaetraz",
+  "alt_text": "Carrossel da Leva e Traz Transporte. Capa com foto do interior de uma van com fileiras de poltronas e TV ao fundo, selo Dica de viagem e o título: Checklist para sua viagem em grupo. Subtítulo: o que acertar antes da saída para todo mundo curtir sem imprevistos. Slides seguintes: 1, lista de passageiros com nome e contato de cada pessoa; 2, ponto e horário de saída com folga; 3, bagagem combinada antes; 4, roteiro com paradas para descanso e refeição; 5, uma pessoa responsável pelo grupo. Slide final com a chamada: peça um orçamento sem compromisso. Rodapé com o site levaetraztransporte.com.br e o perfil @levaetraz.transporte."
+}
