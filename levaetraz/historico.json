@@ -58,5 +58,15 @@
     "title": "Checklist para sua viagem em grupo",
     "arquivo": "levaetraz/posts/2026-11-28-checklist-viagem-em-grupo-1.jpg",
     "media_id": "18203983987379736"
+  },
+  {
+    "data": "2026-11-29",
+    "tipo": "servico",
+    "pilar": "turismo",
+    "layout": "foto_split",
+    "foto": "fotos/van-executiva-interior-tv.jpg",
+    "title": "Férias em grupo com van e motorista",
+    "arquivo": "levaetraz/posts/2026-11-29-van-com-motorista-ferias.jpg",
+    "media_id": "18152834344575040"
   }
 ]
