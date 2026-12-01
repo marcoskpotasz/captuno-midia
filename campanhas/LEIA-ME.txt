@@ -1,0 +1,46 @@
+CAPTUNO — CRIATIVOS DAS CAMPANHAS (dezembro/2026)
+
+ESTRUTURA
+meta/<cidade>/feed-4x5/        1080x1350  Feed do Instagram e Facebook (4 por cidade)
+meta/<cidade>/stories-9x16/    1080x1920  Stories e Reels (4 por cidade)
+meta/<cidade>/video-9x16/      MP4 ~13 s, 1080x1920, sem áudio (Reels e Stories)
+meta/_cenas-dos-videos/        cenas soltas dos vídeos, para editar ou usar como imagem
+google/paisagem-1200x628/      Display / Demand Gen 1,91:1
+google/quadrado-1200x1200/     Display / Demand Gen 1:1
+google/logos/                  logo 1:1 (1200x1200) e 4:1 (1200x300)
+anteriores-18-11/              artes gerais criadas em 18/11 (Salvador/SP). Atenção: o
+                               calendário da arte "Matricula2027" marca NOV como "agora";
+                               usar as versões novas por cidade.
+
+CIDADES E ORDEM DE USO (seção 17 da estratégia)
+1. Porto Alegre e Recife: entram primeiro (Meta, 1 campanha de Leads, 2 conjuntos).
+2. Rio de Janeiro e Fortaleza: entram após 6 semanas no lugar da cidade com pior custo por diagnóstico.
+
+CONCEITOS (por cidade)
+RaioX         "<Cidade>: sua escola está perdendo matrículas no WhatsApp?"
+IA22h         "Escolas de <Cidade>: nenhuma família sem resposta. Nem às 22h."
+Matricula2027 "Em <Cidade>, as turmas de 2027 se decidem agora."
+Bairros       "Apareça para as famílias do seu bairro." (com os bairros da cidade)
+Vídeo         Gancho "Um pai mandou mensagem às 22h" -> IA responde -> visita agendada -> Raio-X.
+
+TEXTOS SUGERIDOS PARA OS ANÚNCIOS DO META
+Texto principal: Sua escola responde as famílias na hora, inclusive à noite? Com o Raio-X de Captação
+  grátis, testamos o atendimento da sua escola como uma família interessada e mostramos onde as
+  matrículas se perdem. 100% online.
+Título: Raio-X de Captação grátis
+Descrição: Para escolas de <Cidade>
+Botão: Saiba mais (ou Enviar mensagem, no teste com WhatsApp)
+Destino: https://captuno.com.br/lp/raio-x/<slug-da-cidade>?utm_source=meta&utm_medium=paid_social&utm_campaign=raiox-<slug>-202612&utm_content=<nome-do-arquivo>
+
+GOOGLE PESQUISA (texto, sem arte)
+Títulos (até 30 caracteres): Marketing para Escolas | Captação de Alunos 2027 | Raio-X de Captação Grátis |
+  IA no WhatsApp da Escola | Painel de Matrículas | Turmas Cheias em 2027 | Atendimento 100% Online |
+  Mais Matrículas na Sua Escola
+Descrições (até 90): Testamos o atendimento da sua escola como uma família e mostramos onde perde matrículas. |
+  Campanhas, atendimento com IA e painel de matrículas por canal. Peça seu Raio-X grátis. |
+  Sua campanha de matrícula 2027 se decide agora. Simule sua meta em 1 minuto.
+
+OBSERVAÇÕES
+- Nenhuma arte usa rosto da equipe ou menciona reuniões presenciais.
+- Números de painel e simulador são ilustrativos e estão marcados como exemplo/simulação.
+- Vídeos sem áudio: dá para adicionar música da biblioteca do Meta na hora de subir.
