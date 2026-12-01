@@ -80,5 +80,21 @@
     "title": "Viagem com crianças e avós pede outro ritmo",
     "arquivo": "levaetraz/posts/2026-11-30-viagem-criancas-e-avos.jpg",
     "media_id": "18113678645618954"
+  },
+  {
+    "data": "2026-12-01",
+    "dia_semana": "terca",
+    "tipo": "servico",
+    "pilar": "corporativo",
+    "layout": "mosaico",
+    "tema": "azul",
+    "foto": [
+      "fotos/micro-onibus-interior.jpg",
+      "fotos/onibus-lateral.jpg",
+      "fotos/van-poltronas-giratorias.jpg"
+    ],
+    "title": "Do diretor ao time inteiro, o veículo certo",
+    "arquivo": "levaetraz/posts/2026-12-01-veiculo-certo-para-cada-equipe.jpg",
+    "media_id": "18148964077505336"
   }
 ]
