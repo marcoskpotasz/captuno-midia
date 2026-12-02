@@ -1,0 +1,80 @@
+{
+  "imagens": [
+    {
+      "id": "LT_Grupos_Img_Fim-de-ano_v1", "layout": "foto", "tipo": "servico", "pilar": "turismo",
+      "chip": "Transporte para grupos",
+      "title": "Seu grupo junto <em>do começo ao fim</em>",
+      "subtitle": "Festas, confraternizações e férias com motorista e horário combinado.",
+      "cta": "Peça seu orçamento no WhatsApp",
+      "foto": "fotos/micro-onibus-externo-logo.jpg",
+      "story": {"title": "Seu grupo junto <em>do começo ao fim</em>", "subtitle": "Van, micro-ônibus ou ônibus com motorista para as festas e as férias.", "botao": "Pedir orçamento no WhatsApp"}
+    },
+    {
+      "id": "LT_Grupos_Img_Sem-preocupacao_v1", "layout": "foto_split", "tipo": "servico", "pilar": "turismo",
+      "chip": "Viagem em grupo",
+      "title": "Ninguém do grupo precisa <em>dirigir</em>",
+      "subtitle": "Todo mundo no mesmo veículo, com motorista profissional.",
+      "bullets": ["Van, micro-ônibus ou ônibus", "Roteiro e horários combinados", "Desde 1997 em São Paulo"],
+      "cta": "Conte o destino e a data",
+      "foto": "fotos/van-poltronas-couro.jpg",
+      "story": {"foto": "fotos/van-interior-corredor.jpg", "title": "Ninguém do grupo precisa <em>dirigir</em>", "subtitle": "Sem estacionamento, sem carro na estrada, sem ninguém cansado ao volante.", "botao": "Contar o destino no WhatsApp"}
+    },
+    {
+      "id": "LT_Corp_Img_Pontualidade_v1", "layout": "classico", "tipo": "servico", "pilar": "corporativo",
+      "chip": "Fretamento corporativo",
+      "title": "Sua equipe chega <em>no horário</em>. Todos os dias.",
+      "subtitle": "Rotas planejadas para os turnos da sua empresa em São Paulo.",
+      "bullets": ["Rotas por turno e região", "Vans, micro-ônibus e ônibus", "Motoristas profissionais"],
+      "cta": "Peça uma proposta pelo WhatsApp",
+      "story": {"foto": "fotos/micro-onibus-interior.jpg", "title": "Sua equipe chega <em>no horário</em>. Todos os dias.", "subtitle": "Fretamento de funcionários com rotas planejadas para cada turno.", "botao": "Pedir proposta no WhatsApp"}
+    },
+    {
+      "id": "LT_Corp_Img_Mito_v1", "layout": "mito_verdade", "tipo": "servico", "pilar": "corporativo",
+      "chip": "Transporte de funcionários",
+      "mito": "Fretamento é só para empresa grande.",
+      "verdade": "Com vans e micro-ônibus, dá para montar rotas para equipes pequenas e médias. Peça uma proposta pelo WhatsApp.",
+      "story": {"foto": "fotos/van-poltronas-giratorias.jpg", "chip": "Mito ou verdade?", "title": "Fretamento não é <em>só para empresa grande</em>", "subtitle": "Vans e micro-ônibus atendem equipes pequenas e médias.", "botao": "Pedir proposta no WhatsApp"}
+    },
+    {
+      "id": "LT_Corp_Img_Frota_v1", "layout": "mosaico", "tipo": "servico", "pilar": "corporativo", "tema": "marinho",
+      "chip": "Frota própria desde 1997",
+      "title": "Vans, micro-ônibus e ônibus para <em>a sua equipe</em>",
+      "fotos": ["fotos/micro-onibus-externo-logo.jpg", "fotos/onibus-interior-poltronas-logo.jpg", "fotos/van-cabine-motorista.jpg"],
+      "story": {"foto": "fotos/onibus-interior-poltronas-logo.jpg", "chip": "Frota própria desde 1997", "title": "Transporte para <em>a sua equipe</em>", "subtitle": "Fretamento de funcionários e eventos da empresa em São Paulo.", "botao": "Falar com a Leva e Traz"}
+    }
+  ],
+  "carrosseis": [
+    {
+      "id": "LT_Grupos_Car_Ocasioes_v1",
+      "cartoes": [
+        {"title": "Excursões e viagens", "text": "Ônibus e micro-ônibus para levar o grupo todo junto.", "foto": "fotos/onibus-interior-poltronas-logo.jpg"},
+        {"title": "Shows e eventos", "text": "Vai e volta juntos, sem se preocupar com estacionamento.", "foto": "fotos/van-interior-corredor.jpg"},
+        {"title": "Casamentos", "text": "Transporte de convidados entre cerimônia, festa e hotel.", "foto": "fotos/van-executiva-interior-tv.jpg"},
+        {"title": "Aeroporto", "text": "Transfer para Guarulhos com espaço para as malas.", "foto": "fotos/van-poltronas-giratorias.jpg"},
+        {"cta": "Pedir orçamento no WhatsApp", "chip": "Leva e Traz Transporte", "title": "Conte o destino e a data", "text": "A gente indica o veículo certo para o tamanho do seu grupo."}
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "id": "LT_Grupos_Vid_Reels_v1",
+      "cenas": [
+        {"foto": "fotos/micro-onibus-externo-logo.jpg", "title": "Vai viajar <em>em grupo</em>?", "text": "Festa, excursão, show ou casamento.", "dur": 3.0},
+        {"foto": "fotos/van-interior-corredor.jpg", "title": "Todo mundo junto, <em>ninguém dirigindo</em>", "text": "Van, micro-ônibus ou ônibus com motorista.", "dur": 3.2},
+        {"foto": "fotos/van-executiva-interior-tv.jpg", "title": "Conforto do embarque <em>ao destino</em>", "text": "Roteiro e horários combinados com você.", "dur": 3.2},
+        {"foto": "fotos/onibus-interior-poltronas-logo.jpg", "title": "Desde 1997 <em>em São Paulo</em>", "text": "Frota própria para grupos de todos os tamanhos.", "dur": 3.0},
+        {"final": true, "title": "Conte o destino e a data", "text": "Respondemos pelo WhatsApp com o orçamento.", "botao": "Pedir orçamento no WhatsApp", "dur": 3.2}
+      ]
+    },
+    {
+      "id": "LT_Corp_Vid_Reels_v1",
+      "cenas": [
+        {"foto": "fotos/micro-onibus-interior.jpg", "title": "Sua equipe chegou <em>atrasada</em> de novo?", "text": "Trânsito, ônibus lotado, turnos que não fecham.", "dur": 3.0},
+        {"foto": "fotos/micro-onibus-externo-logo.jpg", "title": "Fretamento com <em>rotas por turno</em>", "text": "Embarque perto de casa e chegada no horário.", "dur": 3.2},
+        {"foto": "fotos/van-cabine-motorista.jpg", "title": "Motoristas <em>profissionais</em>", "text": "Vans, micro-ônibus e ônibus do tamanho da equipe.", "dur": 3.2},
+        {"foto": "fotos/onibus-interior-poltronas-logo.jpg", "title": "Desde 1997 <em>em São Paulo</em>", "text": "Para equipes pequenas, médias e grandes.", "dur": 3.0},
+        {"final": true, "title": "Monte a rota da sua empresa", "text": "Conte quantos funcionários e quais turnos. Enviamos a proposta.", "botao": "Pedir proposta no WhatsApp", "dur": 3.2}
+      ]
+    }
+  ]
+}
