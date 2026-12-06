@@ -144,5 +144,17 @@
     "title": "O dia de trabalho começa no trajeto, não na mesa",
     "arquivo": "posts/2026-12-05-dia-comeca-no-trajeto.jpg",
     "media_id": "18063416267555201"
+  },
+  {
+    "data": "2026-12-06",
+    "dia_semana": "domingo",
+    "tipo": "foto",
+    "pilar": "turismo",
+    "layout": "so_foto",
+    "tema": null,
+    "foto": "fotos/micro-onibus-externo-logo.jpg",
+    "title": null,
+    "arquivo": "posts/2026-12-06-micro-onibus-pronto-para-a-estrada.jpg",
+    "media_id": "17942250279123750"
   }
 ]
