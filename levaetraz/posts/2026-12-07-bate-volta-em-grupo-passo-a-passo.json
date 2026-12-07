@@ -1,0 +1,20 @@
+{
+  "tipo": "conteudo",
+  "pilar": "turismo",
+  "layout": "carrossel",
+  "tema": "azul",
+  "tema_slides": "claro",
+  "chip": "Passo a passo",
+  "title": "Bate-volta em grupo: do convite à <em>volta para casa</em>",
+  "slides": [
+    {"title": "Combine destino e data", "text": "Proponha duas ou três opções e deixe o grupo votar. Decidir junto aumenta a adesão."},
+    {"title": "Feche quem vai e como dividir", "text": "Confirme os nomes e explique logo como os custos serão divididos, sem surpresa depois."},
+    {"title": "Escolha o veículo pelo grupo", "text": "Com o número de pessoas fechado, fica fácil decidir entre van, micro-ônibus ou ônibus."},
+    {"title": "Planeje a volta com folga", "text": "Defina o horário de retorno pensando no cansaço do fim do dia e no trânsito de chegada."},
+    {"title": "Mande o resumo para todos", "text": "Ponto de encontro, horários e o que levar em uma única mensagem fixada no grupo."}
+  ],
+  "cta": "Salve e mande para o grupo",
+  "cta_sub": "Para a parte do transporte, fale com a gente pelo link da bio.",
+  "caption": "Bate-volta em grupo dá certo quando a organização começa antes do convite.\n\nUm passo a passo simples para tirar a ideia do papel:\n1. Proponha algumas opções de destino e data e deixe o grupo votar\n2. Feche a lista de quem vai e explique como os custos serão divididos\n3. Com o número de pessoas definido, escolha o veículo do tamanho certo\n4. Planeje o horário de volta com folga, pensando no cansaço e no trânsito\n5. Mande um resumo único com ponto de encontro, horários e o que levar\n\nAssim ninguém fica perdido e o dia rende do começo ao fim. Salve este post e mande para quem sempre organiza os passeios da turma.\n\nLeva e Traz Transporte, viagens em grupo saindo de São Paulo desde 1997.\n\n#levaetraz #saopaulo #viagememgrupo #batevolta #passeioemgrupo #alugueldevan #turismo",
+  "alt_text": "Carrossel da Leva e Traz Transporte. Capa em fundo azul com aspas laranja e o título: Bate-volta em grupo, do convite à volta para casa. Slides seguintes, numerados: 1, combine destino e data deixando o grupo votar; 2, feche quem vai e como dividir os custos; 3, escolha o veículo pelo tamanho do grupo, entre van, micro-ônibus ou ônibus; 4, planeje a volta com folga; 5, mande um resumo único com ponto de encontro, horários e o que levar. Slide final em azul-marinho com a chamada: salve e mande para o grupo, e o site levaetraztransporte.com.br."
+}
