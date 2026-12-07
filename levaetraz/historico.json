@@ -156,5 +156,17 @@
     "title": null,
     "arquivo": "posts/2026-12-06-micro-onibus-pronto-para-a-estrada.jpg",
     "media_id": "17942250279123750"
+  },
+  {
+    "data": "2026-12-07",
+    "dia_semana": "segunda",
+    "tipo": "conteudo",
+    "pilar": "turismo",
+    "layout": "carrossel",
+    "tema": "azul",
+    "foto": null,
+    "title": "Bate-volta em grupo: do convite à volta para casa",
+    "arquivo": "posts/2026-12-07-bate-volta-em-grupo-passo-a-passo-1.jpg",
+    "media_id": "17919750774559182"
   }
 ]
