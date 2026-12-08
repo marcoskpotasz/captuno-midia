@@ -168,5 +168,17 @@
     "title": "Bate-volta em grupo: do convite à volta para casa",
     "arquivo": "posts/2026-12-07-bate-volta-em-grupo-passo-a-passo-1.jpg",
     "media_id": "17919750774559182"
+  },
+  {
+    "data": "2026-12-08",
+    "dia_semana": "terca",
+    "tipo": "servico",
+    "pilar": "familia",
+    "layout": "foto_split",
+    "tema": "claro",
+    "foto": "fotos/onibus-interior-poltronas-logo.jpg",
+    "title": "Visita de fora nas festas? Mostre São Paulo sem dirigir",
+    "arquivo": "posts/2026-12-08-city-tour-visitas-de-fim-de-ano.jpg",
+    "media_id": "17917900455282414"
   }
 ]
