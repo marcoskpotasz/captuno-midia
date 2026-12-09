@@ -1,0 +1,15 @@
+{
+  "tipo": "conteudo",
+  "pilar": "familia",
+  "layout": "comparativo",
+  "tema": "laranja",
+  "chip": "Viagem em família",
+  "title": "Rumo ao aeroporto: o que vai <em>à mão</em> e o que vai atrás",
+  "subtitle": "Separar antes de sair evita abrir mala na calçada do terminal.",
+  "colunas": [
+    {"nome": "À mão", "linhas": ["Documentos de todos", "Remédios de uso diário", "Carregador e lanche", "Agasalho leve"]},
+    {"nome": "No bagageiro", "linhas": ["Malas identificadas", "Carrinho de bebê dobrado", "Presentes bem embalados", "Sacola extra vazia"]}
+  ],
+  "caption": "Na ida ao aeroporto, a pressa costuma estar na hora de achar o documento que ficou no fundo da mala.\n\nUma regra simples ajuda a família inteira: o que vai ser usado no caminho ou no check-in fica à mão; o resto vai acomodado no bagageiro antes de sair de casa.\n\nÀ mão: documentos de todos os viajantes, remédios de uso diário, carregador, um lanche para as crianças e um agasalho leve.\nNo bagageiro: malas com etiqueta de identificação, carrinho de bebê dobrado, presentes bem embalados e uma sacola vazia para o que surgir na viagem.\n\nCombine com todos quem leva os documentos e confira a lista na porta, não no terminal.\n\nSalve para a próxima viagem e compartilhe com quem vai viajar com você nas festas.\n\n#levaetraz #saopaulo #viagememfamilia #aeroporto #ferias #dicasdeviagem #transfer",
+  "alt_text": "Arte laranja com o título 'Rumo ao aeroporto: o que vai à mão e o que vai atrás' e duas colunas. À mão: documentos de todos, remédios de uso diário, carregador e lanche, agasalho leve. No bagageiro: malas identificadas, carrinho de bebê dobrado, presentes bem embalados, sacola extra vazia. Logo da Leva e Traz Transporte."
+}
