@@ -192,5 +192,17 @@
     "title": "Rumo ao aeroporto: o que vai <em>à mão</em> e o que vai atrás",
     "arquivo": "posts/2026-12-09-aeroporto-a-mao-ou-no-bagageiro.jpg",
     "media_id": "17915214951309373"
+  },
+  {
+    "data": "2026-12-10",
+    "dia_semana": "quinta",
+    "tipo": "foto",
+    "pilar": "corporativo",
+    "layout": "so_foto",
+    "tema": null,
+    "foto": "fotos/van-executiva-interior-tv.jpg",
+    "title": null,
+    "arquivo": "posts/2026-12-10-porta-aberta-para-a-equipe.jpg",
+    "media_id": "17931554313443320"
   }
 ]
