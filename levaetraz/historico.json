@@ -204,5 +204,17 @@
     "title": null,
     "arquivo": "posts/2026-12-10-porta-aberta-para-a-equipe.jpg",
     "media_id": "17931554313443320"
+  },
+  {
+    "data": "2026-12-11",
+    "dia_semana": "sexta",
+    "tipo": "servico",
+    "pilar": "turismo",
+    "layout": "dica",
+    "tema": "azul",
+    "foto": null,
+    "title": "Show em grupo? A <em>volta</em> já sai combinada",
+    "arquivo": "posts/2026-12-11-show-em-grupo-volta-combinada.jpg",
+    "media_id": "18137537263688476"
   }
 ]
