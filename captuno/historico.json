@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "data": "2026-12-12",
+    "tipo": "conteudo",
+    "formato": "imagem",
+    "layout": "lista",
+    "identidade": "papel",
+    "pilar": "Gestão e dados",
+    "titulo": "5 cuidados de LGPD na captação de matrículas",
+    "arquivos": [
+      "posts/2026-12-12.jpg"
+    ],
+    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não estava disponível nesta sessão (só leitura/list_actions). Histórico do Windsor mostra também a conta 17841444788317842 bloqueada por 'Application request limit reached' desde 2026-12-04."
+  }
+]
