@@ -11,5 +11,18 @@
       "posts/2026-12-12.jpg"
     ],
     "erro": "não publicado: a ferramenta execute_action do Windsor.ai não estava disponível nesta sessão (só leitura/list_actions). Histórico do Windsor mostra também a conta 17841444788317842 bloqueada por 'Application request limit reached' desde 2026-12-04."
+  },
+  {
+    "data": "2026-12-13",
+    "tipo": "conteudo",
+    "formato": "imagem",
+    "layout": "frase",
+    "identidade": "violeta",
+    "pilar": "Captação de matrículas",
+    "titulo": "Quem visitou e não matriculou ainda está decidindo",
+    "arquivos": [
+      "posts/2026-12-13.jpg"
+    ],
+    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (só list_actions/get_action_history). Última tentativa na conta foi em 2026-12-11 15:01 UTC (limite do Instagram), há mais de 24 h."
   }
 ]
