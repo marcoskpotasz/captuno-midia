@@ -240,5 +240,17 @@
     "title": null,
     "arquivo": "posts/2026-12-13-ferias-em-grupo-sem-volante.jpg",
     "media_id": "17981417765932911"
+  },
+  {
+    "data": "2026-12-14",
+    "dia_semana": "segunda",
+    "tipo": "conteudo",
+    "pilar": "corporativo",
+    "layout": "carrossel",
+    "tema": "laranja",
+    "foto": "fotos/micro-onibus-interior.jpg",
+    "title": "Fretamento para a equipe: <em>por onde começar</em>",
+    "arquivo": "posts/2026-12-14-fretamento-por-onde-comecar-1.jpg",
+    "media_id": "17958462672317582"
   }
 ]
