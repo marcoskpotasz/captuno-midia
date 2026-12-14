@@ -1,0 +1,22 @@
+{
+  "tipo": "conteudo",
+  "pilar": "corporativo",
+  "layout": "carrossel",
+  "tema": "laranja",
+  "tema_slides": "laranja",
+  "chip": "Guia para RH e gestores",
+  "title": "Fretamento para a equipe: <em>por onde começar</em>",
+  "subtitle": "Cinco etapas para tirar o projeto do papel sem improviso.",
+  "foto": "fotos/micro-onibus-interior.jpg",
+  "slides": [
+    {"title": "Mapeie onde a equipe mora", "text": "Reúna bairros ou CEPs de quem vai usar o serviço. É a base para desenhar qualquer rota."},
+    {"title": "Cruze com turnos e horários", "text": "Entrada e saída de cada turno definem quantas viagens são necessárias e em que horário."},
+    {"title": "Desenhe rotas e pontos de embarque", "text": "Pontos seguros, iluminados e fáceis de chegar, com trajetos que não alonguem demais o dia."},
+    {"title": "Escolha o veículo pela ocupação", "text": "Van, micro-ônibus ou ônibus: o tamanho certo para cada rota evita lugar vazio e aperto."},
+    {"title": "Comunique, ouça e ajuste", "text": "Divulgue horários com clareza, colete retornos nas primeiras semanas e refine as rotas."}
+  ],
+  "cta": "Salve e mande para o RH",
+  "cta_sub": "Quer ajuda para montar as rotas da sua empresa? Fale com a gente pelo link da bio.",
+  "caption": "Fretamento para a equipe funciona melhor quando começa pelo planejamento, não pelo veículo.\n\nUm caminho simples para implantar na sua empresa:\n1. Mapeie onde as pessoas moram (bairros ou CEPs de quem vai usar)\n2. Cruze esse mapa com os horários de entrada e saída de cada turno\n3. Desenhe rotas e pontos de embarque seguros, iluminados e fáceis de chegar\n4. Escolha o veículo pela ocupação de cada rota: van, micro-ônibus ou ônibus\n5. Comunique os horários com clareza, ouça a equipe nas primeiras semanas e ajuste\n\nCom essa base, o transporte deixa de ser um improviso e vira parte da rotina da empresa. Salve este post e compartilhe com quem cuida de pessoas e operações aí.\n\nLeva e Traz Transporte, fretamento corporativo em São Paulo desde 1997.\n\n#levaetraz #saopaulo #fretamento #fretamentocorporativo #transportedefuncionarios #rh #gestaodepessoas",
+  "alt_text": "Carrossel da Leva e Traz Transporte. Capa com foto do interior de um micro-ônibus com fileiras de poltronas estofadas e cortinas, e o título: Fretamento para a equipe, por onde começar. Slides seguintes, numerados: 1, mapeie onde a equipe mora; 2, cruze com turnos e horários; 3, desenhe rotas e pontos de embarque; 4, escolha o veículo pela ocupação; 5, comunique, ouça e ajuste. Slide final em azul-marinho com a chamada: salve e mande para o RH, e o site levaetraztransporte.com.br."
+}
