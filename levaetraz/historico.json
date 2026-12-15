@@ -252,5 +252,21 @@
     "title": "Fretamento para a equipe: <em>por onde começar</em>",
     "arquivo": "posts/2026-12-14-fretamento-por-onde-comecar-1.jpg",
     "media_id": "17958462672317582"
+  },
+  {
+    "data": "2026-12-15",
+    "dia_semana": "terca",
+    "tipo": "servico",
+    "pilar": "corporativo",
+    "layout": "mosaico",
+    "tema": "azul",
+    "foto": [
+      "fotos/van-interior-corredor.jpg",
+      "fotos/frota-vans-externo.jpg",
+      "fotos/van-cabine-motorista.jpg"
+    ],
+    "title": "Rotas de 2027: planeje agora,<br><em>rode em janeiro</em>",
+    "arquivo": "posts/2026-12-15-rotas-2027-planeje-agora.jpg",
+    "media_id": "18435501007152821"
   }
 ]
