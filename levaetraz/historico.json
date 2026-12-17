@@ -280,5 +280,17 @@
     "title": "Em viagem em grupo, quanto menos paradas, melhor",
     "arquivo": "posts/2026-12-16-paradas-viagem-em-grupo.jpg",
     "media_id": "17877513009639866"
+  },
+  {
+    "data": "2026-12-17",
+    "dia_semana": "quinta",
+    "tipo": "foto",
+    "pilar": "familia",
+    "layout": "so_foto",
+    "tema": null,
+    "foto": "fotos/van-poltronas-couro.jpg",
+    "title": null,
+    "arquivo": "posts/2026-12-17-familia-junta-nas-festas.jpg",
+    "media_id": "18119076161027598"
   }
 ]
