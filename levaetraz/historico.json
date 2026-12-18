@@ -292,5 +292,17 @@
     "title": null,
     "arquivo": "posts/2026-12-17-familia-junta-nas-festas.jpg",
     "media_id": "18119076161027598"
+  },
+  {
+    "data": "2026-12-18",
+    "dia_semana": "sexta",
+    "tipo": "servico",
+    "pilar": "turismo",
+    "layout": "foto",
+    "tema": "marinho",
+    "foto": "fotos/micro-onibus-externo-logo.jpg",
+    "title": "Aparecida com o grupo todo, <em>sem ninguém ao volante</em>",
+    "arquivo": "levaetraz/posts/2026-12-18-aparecida-em-grupo.jpg",
+    "media_id": "18658618624026529"
   }
 ]
