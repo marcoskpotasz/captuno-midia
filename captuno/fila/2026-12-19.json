@@ -1,0 +1,30 @@
+{
+  "tipo": "conteudo",
+  "formato": "imagem",
+  "layout": "chat",
+  "identidade": "noite",
+  "pilar": "Retenção e rematrícula",
+  "chip": "Inadimplência",
+  "title": "Cobrar a mensalidade <em>sem constranger</em>",
+  "subtitle": "Lembrete gentil, opção de acordo e próximo passo combinado. Ameaça ou exposição é vedada pelo CDC (art. 42).",
+  "fonte": "CDC (Lei 8.078/1990), art. 42; Lei 9.870/1999, art. 6º",
+  "mensagens": [
+    {
+      "de": "escola",
+      "texto": "Oi, Ana! A mensalidade de dezembro ficou em aberto. Podemos combinar uma nova data?",
+      "hora": "09:12"
+    },
+    {
+      "de": "familia",
+      "texto": "Oi! Passou batido. Consigo pagar dia 28.",
+      "hora": "11:40"
+    },
+    {
+      "de": "escola",
+      "texto": "Combinado! Já envio o boleto atualizado.",
+      "hora": "11:42"
+    }
+  ],
+  "caption": "A forma de cobrar uma mensalidade atrasada pesa na decisão de rematrícula tanto quanto a própria dívida.\n\nQuase sempre o atraso é esquecimento ou aperto do mês. Uma cobrança dura transforma um problema de caixa em um problema de relacionamento, e a família começa a olhar outras escolas.\n\nUm roteiro para a secretaria:\n→ Mensagem privada, só com o responsável financeiro. Nunca em grupo de pais.\n→ Comece perguntando, não acusando: \"aconteceu alguma coisa?\".\n→ Ofereça uma saída concreta: nova data, parcelamento ou o boleto atualizado.\n→ Feche com o próximo passo combinado e registre o acordo.\n→ Se não houver resposta, um segundo contato em alguns dias, no mesmo tom.\n\nO que a lei não permite:\n• expor, ameaçar ou constranger quem está em atraso (CDC, art. 42);\n• suspender provas, reter documentos ou aplicar penalidade pedagógica por inadimplência (Lei 9.870/1999, art. 6º).\n\nA criança não pode sentir a cobrança. O combinado é sempre entre a escola e o adulto responsável.\n\nComo a sua escola faz o primeiro contato de cobrança hoje?\n\nSalve e envie para quem cuida do financeiro.\n\nFontes: Código de Defesa do Consumidor (Lei 8.078/1990), art. 42; Lei 9.870/1999, art. 6º (planalto.gov.br).\n\n#gestaoescolar #inadimplencia #rematricula #escolaparticular #secretariaescolar #financeiroescolar",
+  "alt_text": "Arte escura com o título “Cobrar a mensalidade sem constranger” e uma conversa de WhatsApp em que a secretaria lembra a mensalidade em aberto com gentileza e combina nova data com a mãe."
+}
