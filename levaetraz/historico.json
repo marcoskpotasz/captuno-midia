@@ -316,5 +316,17 @@
     "title": "Férias em família começam <em>na véspera</em>, não na estrada",
     "arquivo": "posts/2026-12-19-ferias-comecam-na-vespera.jpg",
     "media_id": "18111855107639839"
+  },
+  {
+    "data": "2026-12-20",
+    "dia_semana": "domingo",
+    "tipo": "foto",
+    "pilar": "turismo",
+    "layout": "so_foto",
+    "tema": null,
+    "foto": "fotos/onibus-interior-poltronas-logo.jpg",
+    "title": null,
+    "arquivo": "posts/2026-12-20-poltronas-prontas-para-o-grupo.jpg",
+    "media_id": "18113329274251325"
   }
 ]
