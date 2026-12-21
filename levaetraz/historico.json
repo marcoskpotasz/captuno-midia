@@ -328,5 +328,17 @@
     "title": null,
     "arquivo": "posts/2026-12-20-poltronas-prontas-para-o-grupo.jpg",
     "media_id": "18113329274251325"
+  },
+  {
+    "data": "2026-12-21",
+    "dia_semana": "segunda",
+    "tipo": "conteudo",
+    "pilar": "seguranca",
+    "layout": "carrossel",
+    "tema": "azul",
+    "foto": "fotos/van-executiva-interior-tv.jpg",
+    "title": "Vai viajar <em>à noite</em> com o grupo? Veja o que muda",
+    "arquivo": "posts/2026-12-21-viagem-noturna-em-grupo.json",
+    "media_id": "18016134047770760"
   }
 ]
