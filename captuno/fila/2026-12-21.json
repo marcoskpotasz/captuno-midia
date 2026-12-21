@@ -1,0 +1,18 @@
+{
+  "tipo": "conteudo",
+  "formato": "carrossel",
+  "identidade": "lima",
+  "pilar": "Captação de matrículas",
+  "chip": "Proposta e negociação",
+  "title": "“Tem desconto?” <em>5 erros</em> ao responder a família",
+  "subtitle": "A pergunta chega em quase toda negociação de matrícula. A resposta decide se a conversa continua.",
+  "slides": [
+    {"kicker": "Erro 1", "title": "Dar o desconto na primeira mensagem", "text": "Antes de falar de preço, entenda a família: série, o que ela procura e o que pesa na decisão. Desconto sem contexto vira o assunto principal."},
+    {"kicker": "Erro 2", "title": "Responder só “não temos”", "text": "Um “não” seco encerra a conversa. Explique o que está incluído na mensalidade e convide para conhecer a proposta pedagógica."},
+    {"kicker": "Erro 3", "title": "Cada pessoa da equipe dá uma condição", "text": "Defina por escrito a política de descontos (irmãos, pagamento anual, convênios) e quem pode aprovar exceções."},
+    {"kicker": "Erro 4", "title": "Desconto sem prazo e sem regra", "text": "Toda condição precisa de validade e critério claro. “Até 15/01, para matrícula do 1º ano” é mais justo e mais fácil de cumprir."},
+    {"kicker": "Erro 5", "title": "Não registrar o que foi oferecido", "text": "Anote a proposta no histórico da família. Assim o retorno é coerente e a escola sabe quais condições realmente fecham matrículas."}
+  ],
+  "caption": "“Qual é o valor? Tem desconto?” é das primeiras perguntas que a secretaria ouve em época de matrícula. E a forma de responder pesa mais do que o percentual.\n\nQuando o desconto aparece cedo demais, a conversa vira leilão: a família passa a comparar só preço, e a escola deixa de mostrar o que tem de melhor. Quando a resposta é um “não” seco, a família simplesmente para de responder.\n\nUm caminho mais seguro:\n→ Pergunte antes de responder: para qual série, o que a família procura, o que é mais importante para ela.\n→ Mostre o que está incluído na mensalidade e o que diferencia a proposta pedagógica.\n→ Se houver condição especial, apresente com regra e prazo, igual para todas as famílias na mesma situação.\n→ Registre o que foi oferecido e combine o próximo passo: visita, envio da proposta ou retorno numa data.\n\nUma política de descontos escrita, conhecida por toda a equipe, evita promessas diferentes para famílias parecidas — e dá segurança para a secretaria conduzir a conversa.\n\nA sua escola tem essa política por escrito? Salve e compartilhe com quem atende as famílias.\n\n#captacaodealunos #matriculas #gestaoescolar #secretariaescolar #escolaparticular #atendimentoescolar",
+  "alt_text": "Carrossel em fundo verde-lima com o título “Tem desconto? 5 erros ao responder a família” e um slide por erro, da oferta precoce de desconto à falta de registro da proposta."
+}
