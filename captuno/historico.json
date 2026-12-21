@@ -49,6 +49,7 @@
     "arquivos": [
       "posts/2026-12-20.jpg"
     ],
-    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (só list_actions/get_action_history). Última tentativa na conta foi em 2026-12-17 15:01 UTC (limite do Instagram), há mais de 24 h."
+    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (só list_actions/get_action_history). Última tentativa na conta foi em 2026-12-17 15:01 UTC (limite do Instagram), há mais de 24 h. Nova execução em 2026-12-20 22h26 (Brasília): execute_action continuou ausente após 3 tentativas; nada publicado.",
+    "origem": "fila"
   }
 ]
