@@ -1,0 +1,23 @@
+{
+  "tipo": "conteudo",
+  "pilar": "seguranca",
+  "layout": "carrossel",
+  "tema": "azul",
+  "tema_slides": "azul",
+  "posicao_texto": "topo",
+  "chip": "Segurança em 5 passos",
+  "title": "Vai viajar <em>à noite</em> com o grupo? Veja o que muda",
+  "subtitle": "Cuidados simples para a estrada no escuro, do embarque à chegada.",
+  "foto": "fotos/van-executiva-interior-tv.jpg",
+  "slides": [
+    {"title": "Motorista descansado antes da saída", "text": "Quem dirige à noite precisa sair bem dormido. Ao contratar, pergunte como a empresa organiza o descanso de quem vai ao volante."},
+    {"title": "Paradas em locais iluminados", "text": "Prefira postos e pontos de apoio movimentados e bem iluminados para descer, esticar as pernas e voltar a bordo."},
+    {"title": "Cinto afivelado, mesmo cochilando", "text": "À noite muita gente dorme na viagem. O cinto continua afivelado o trajeto todo, também com a poltrona reclinada."},
+    {"title": "Bagagem presa, corredor livre", "text": "Malas no bagageiro, mochilas sob o assento. No escuro, um corredor livre evita tropeços e quedas."},
+    {"title": "Conte o grupo a cada parada", "text": "Antes de seguir viagem, confirme que todos voltaram. Um responsável com a lista de nomes resolve isso em segundos."}
+  ],
+  "cta": "Salve para a próxima viagem noturna",
+  "cta_sub": "Vai levar o grupo para a estrada nas festas? Fale com a gente pelo link da bio.",
+  "caption": "Viajar à noite com o grupo pede alguns cuidados a mais. A estrada é a mesma, mas o escuro muda a rotina a bordo.\n\nO que vale combinar antes de sair:\n1. Motorista descansado: quem dirige à noite precisa sair bem dormido. Pergunte à empresa como ela organiza isso.\n2. Paradas em postos e pontos de apoio movimentados e bem iluminados.\n3. Cinto afivelado o trajeto todo, mesmo para quem vai cochilar com a poltrona reclinada.\n4. Malas no bagageiro e mochilas sob o assento, com o corredor sempre livre.\n5. Um responsável conta o grupo a cada parada antes de seguir viagem.\n\nCom tudo combinado, o grupo descansa e chega bem. Salve este post e compartilhe com quem vai organizar a próxima viagem.\n\nLeva e Traz Transporte, viagens em grupo saindo de São Paulo desde 1997.\n\n#levaetraz #saopaulo #segurancanaestrada #viagememgrupo #viagemnoturna #fretamento #vancommotorista",
+  "alt_text": "Carrossel da Leva e Traz Transporte. Capa com foto do interior de uma van executiva com poltronas, TV e a porta aberta, e o título: Vai viajar à noite com o grupo? Veja o que muda. Slides seguintes, numerados: 1, motorista descansado antes da saída; 2, paradas em locais iluminados; 3, cinto afivelado, mesmo cochilando; 4, bagagem presa, corredor livre; 5, conte o grupo a cada parada. Slide final em azul-marinho com a chamada: salve para a próxima viagem noturna."
+}
