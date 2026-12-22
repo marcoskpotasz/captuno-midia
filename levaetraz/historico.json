@@ -340,5 +340,17 @@
     "title": "Vai viajar <em>à noite</em> com o grupo? Veja o que muda",
     "arquivo": "posts/2026-12-21-viagem-noturna-em-grupo.json",
     "media_id": "18016134047770760"
+  },
+  {
+    "data": "2026-12-22",
+    "dia_semana": "terca",
+    "tipo": "servico",
+    "pilar": "corporativo",
+    "layout": "foto_split",
+    "tema": "claro",
+    "foto": "fotos/van-poltronas-giratorias.jpg",
+    "title": "Do desembarque à reunião, <em>sem fila de táxi</em>",
+    "arquivo": "posts/2026-12-22-do-desembarque-a-reuniao.jpg",
+    "media_id": "18141781945636371"
   }
 ]
