@@ -71,5 +71,24 @@
     ],
     "origem": "novo",
     "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (só leitura/list_actions/get_action_history). Última tentativa na conta foi em 2026-12-17 15:01 UTC (limite do Instagram), há mais de 12 h."
+  },
+  {
+    "data": "2026-12-22",
+    "tipo": "conteudo",
+    "formato": "carrossel",
+    "layout": "checklist",
+    "identidade": "calendario",
+    "pilar": "Gestão escolar",
+    "titulo": "Antes das férias da equipe, deixe a escola pronta para janeiro",
+    "arquivos": [
+      "../instagram/dezembro/P21-1.jpg",
+      "../instagram/dezembro/P21-2.jpg",
+      "../instagram/dezembro/P21-3.jpg",
+      "../instagram/dezembro/P21-4.jpg",
+      "../instagram/dezembro/P21-5.jpg",
+      "../instagram/dezembro/P21-6.jpg"
+    ],
+    "origem": "calendario",
+    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (só leitura/list_actions/get_action_history). Última tentativa na conta foi em 2026-12-17 15:01 UTC (limite do Instagram), há mais de 12 h. Item P21 do instagram/calendario.json."
   }
 ]
