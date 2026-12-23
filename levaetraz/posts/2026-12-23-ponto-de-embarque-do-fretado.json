@@ -1,0 +1,15 @@
+{
+  "tipo": "conteudo",
+  "pilar": "corporativo",
+  "layout": "comparativo",
+  "tema": "laranja",
+  "chip": "Transporte corporativo",
+  "title": "Ponto de embarque do fretado: <em>o que funciona</em> e o que atrasa",
+  "subtitle": "Um bom ponto de embarque deixa a rota previsível para toda a equipe.",
+  "colunas": [
+    {"nome": "Funciona", "linhas": ["Local iluminado e coberto", "Espaço para o veículo parar", "Perto de ônibus ou metrô", "Mesmo horário todo dia"]},
+    {"nome": "Atrasa", "linhas": ["Esquina sem onde encostar", "Desvio para uma só pessoa", "Ponto que muda sempre", "Espera sem regra clara"]}
+  ],
+  "caption": "O fretado atrasa e a culpa nem sempre é do trânsito: muitas vezes está no ponto de embarque.\n\nNa hora de montar ou revisar a rota da equipe para 2027, vale olhar cada parada com calma:\n\n• Prefira locais iluminados e cobertos, onde o colaborador espera com segurança no começo da manhã ou no fim do turno.\n• Escolha pontos onde o veículo consegue encostar sem parar em fila dupla ou em cima da faixa.\n• Pontos perto de ônibus e metrô facilitam a vida de quem mora mais longe da rota.\n• Mantenha os mesmos pontos e horários: mudança frequente confunde e gera espera.\n• Combine com todos um tempo de tolerância e um canal para avisar faltas.\n\nCom paradas bem escolhidas, a rota fica mais curta, previsível e segura para todo mundo.\n\nSalve e compartilhe com quem cuida do transporte da sua empresa.\n\n#levaetraz #saopaulo #fretamento #transportecorporativo #fretamentocorporativo #rh #gestaodepessoas",
+  "alt_text": "Arte com fundo laranja, logo da Leva e Traz e o título 'Ponto de embarque do fretado: o que funciona e o que atrasa'. Duas colunas. Funciona: local iluminado e coberto, espaço para o veículo parar, perto de ônibus ou metrô, mesmo horário todo dia. Atrasa: esquina sem onde encostar, desvio para uma só pessoa, ponto que muda sempre, espera sem regra clara. Assinatura @levaetraz.transporte."
+}
