@@ -352,5 +352,17 @@
     "title": "Do desembarque à reunião, <em>sem fila de táxi</em>",
     "arquivo": "posts/2026-12-22-do-desembarque-a-reuniao.jpg",
     "media_id": "18141781945636371"
+  },
+  {
+    "data": "2026-12-23",
+    "dia_semana": "quarta",
+    "tipo": "conteudo",
+    "pilar": "corporativo",
+    "layout": "comparativo",
+    "tema": "laranja",
+    "foto": null,
+    "title": "Ponto de embarque do fretado: <em>o que funciona</em> e o que atrasa",
+    "arquivo": "posts/2026-12-23-ponto-de-embarque-do-fretado.jpg",
+    "media_id": "17921402880481082"
   }
 ]
