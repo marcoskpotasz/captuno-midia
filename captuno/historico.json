@@ -104,5 +104,19 @@
     ],
     "origem": "calendario",
     "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (só leitura/list_actions/get_action_history). Última tentativa na conta foi em 2026-12-17 15:01 UTC (limite do Instagram), há mais de 12 h. Item P22 do instagram/calendario.json."
+  },
+  {
+    "data": "2026-12-24",
+    "tipo": "servico",
+    "formato": "imagem",
+    "layout": "oferta",
+    "identidade": "grade",
+    "pilar": "Atendimento e WhatsApp",
+    "titulo": "A secretaria está de recesso. As famílias, não.",
+    "arquivos": [
+      "posts/2026-12-24.jpg"
+    ],
+    "origem": "novo",
+    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (só leitura/list_actions/get_action_history disponíveis). Post pronto para publicação manual."
   }
 ]
