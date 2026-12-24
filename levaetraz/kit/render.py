@@ -17,7 +17,7 @@ Campos comuns:
   caption, alt_text
 
 Layouts e campos específicos:
-  so_foto       foto, sem texto. "marca": true põe um logo pequeno no canto (padrão: sem nada)
+  so_foto       foto, sem texto. "marca": true põe um logo pequeno no canto (padrão: sem nada); "posicao" opcional sobrepõe o enquadramento do catálogo
   foto          foto em tela cheia + título. "posicao_texto": "base" (padrão) | "topo"
   foto_split    foto no topo, título e até 3 itens abaixo
   moldura       foto emoldurada estilo editorial + título curto
@@ -130,7 +130,7 @@ def closing(p, t, navy_band=True):
         return band + footer(p["cta"])
     return sig(t)
 
-def photo(rel):
+def photo(rel, override=None):
     pth = (ROOT / rel).resolve()
     if not pth.exists():
         raise SystemExit(f"foto não encontrada: {rel}")
@@ -140,6 +140,8 @@ def photo(rel):
             for f in json.loads(cat.read_text(encoding="utf-8")):
                 if pathlib.Path(f["arquivo"]).name == pth.name:
                     pos = f.get("posicao", pos)
+    if override:
+        pos = override
     return f"url('{pth.as_uri()}') {pos} / cover no-repeat"
 
 def page(t, body, css="", cls=""):
@@ -154,7 +156,7 @@ def so_foto(p):
     if p.get("marca"):
         mark = (f'<div style="position:absolute;right:48px;bottom:48px;background:rgba(18,50,79,.55);padding:14px 20px;border-radius:6px">'
                 f'{logo("logo-branco.png")}</div>')
-    css = f".bg {{ position:absolute; inset:0; background:{photo(p['foto'])}; }} .logo {{ height: 54px; }}"
+    css = f".bg {{ position:absolute; inset:0; background:{photo(p['foto'], p.get('posicao'))}; }} .logo {{ height: 54px; }}"
     return page(t, f'<div class="bg"></div>{mark}', css)
 
 def foto(p):
