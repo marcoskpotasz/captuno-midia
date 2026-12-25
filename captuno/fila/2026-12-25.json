@@ -1,0 +1,19 @@
+{
+  "tipo": "conteudo",
+  "formato": "carrossel",
+  "identidade": "papel",
+  "pilar": "Retenção e rematrícula",
+  "layout": "roteiro",
+  "chip": "Rematrícula",
+  "title": "Rematrícula pendente: <em>roteiro</em> de WhatsApp para janeiro",
+  "subtitle": "Quatro mensagens para retomar a conversa com quem ainda não renovou, sem pressão e sem silêncio.",
+  "slides": [
+    {"kicker": "Antes de escrever", "title": "Separe as famílias por motivo", "text": "Esqueceu, está em dúvida, tem pendência financeira ou vai mudar de cidade. Cada grupo pede uma conversa diferente."},
+    {"kicker": "Mensagem 1", "title": "Lembrete simples e cordial", "text": "“Oi, [nome]! A rematrícula do [aluno] para 2027 está aberta até [data]. Posso te enviar o link ou tirar alguma dúvida?”"},
+    {"kicker": "Mensagem 2", "title": "Pergunta aberta, sem cobrança", "text": "“Ficou alguma dúvida sobre 2027? Se quiser, a coordenação conversa com você por vídeo ou aqui mesmo.”"},
+    {"kicker": "Mensagem 3", "title": "Condição clara, com prazo", "text": "Se houver pendência, ofereça um caminho por escrito: parcelamento, data e regra iguais para todas as famílias na mesma situação."},
+    {"kicker": "Mensagem 4", "title": "Respeite a decisão e registre", "text": "Se a família não vai renovar, agradeça, pergunte o motivo e anote. Esse dado mostra o que corrigir para o próximo ano."}
+  ],
+  "caption": "Janeiro chegou e ainda tem família que não fez a rematrícula? Antes de ligar para todo mundo com a mesma mensagem, vale organizar a conversa.\n\nA família que esqueceu precisa só de um lembrete com link. A que está em dúvida precisa de alguém disposto a ouvir. A que tem pendência precisa de uma proposta clara, e não de constrangimento. E a que já decidiu sair merece respeito — e pode explicar o que levou a essa decisão.\n\nUm roteiro simples para a secretaria:\n→ Separe a lista por motivo antes do primeiro contato.\n→ Comece com um lembrete cordial, com prazo e link.\n→ Na falta de resposta, faça uma pergunta aberta e ofereça uma conversa com a coordenação.\n→ Para pendências, apresente a condição por escrito, com regra igual para todos.\n→ Registre cada resposta, inclusive os motivos de saída.\n\nEsse registro vira a melhor pesquisa de satisfação da escola: mostra onde a experiência falhou e o que ajustar antes da próxima campanha.\n\nSalve e compartilhe com quem cuida da rematrícula na sua escola.\n\n#rematricula #gestaoescolar #retencaodealunos #secretariaescolar #escolaparticular #atendimentoescolar",
+  "alt_text": "Carrossel em fundo creme com o título “Rematrícula pendente: roteiro de WhatsApp para janeiro” e slides com quatro mensagens para famílias que ainda não renovaram."
+}
