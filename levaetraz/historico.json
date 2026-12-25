@@ -376,5 +376,17 @@
     "title": null,
     "arquivo": "posts/2026-12-24-noite-de-reencontros.jpg",
     "media_id": "18112862575975879"
+  },
+  {
+    "data": "2026-12-25",
+    "dia_semana": "sexta",
+    "tipo": "servico",
+    "pilar": "familia",
+    "layout": "moldura",
+    "tema": "marinho",
+    "foto": "fotos/micro-onibus-interior.jpg",
+    "title": "Família grande? <em>Todo mundo junto</em>, no mesmo veículo",
+    "arquivo": "posts/2026-12-25-familia-toda-junta.jpg",
+    "media_id": "18134354165475452"
   }
 ]
