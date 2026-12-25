@@ -118,5 +118,25 @@
     ],
     "origem": "novo",
     "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (só leitura/list_actions/get_action_history disponíveis). Post pronto para publicação manual."
+  },
+  {
+    "data": "2026-12-25",
+    "tipo": "conteudo",
+    "formato": "carrossel",
+    "layout": "roteiro",
+    "identidade": "papel",
+    "pilar": "Retenção e rematrícula",
+    "titulo": "Rematrícula pendente: roteiro de WhatsApp para janeiro",
+    "arquivos": [
+      "posts/2026-12-25-1.jpg",
+      "posts/2026-12-25-2.jpg",
+      "posts/2026-12-25-3.jpg",
+      "posts/2026-12-25-4.jpg",
+      "posts/2026-12-25-5.jpg",
+      "posts/2026-12-25-6.jpg",
+      "posts/2026-12-25-7.jpg"
+    ],
+    "origem": "novo",
+    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history). Conta 17841444788317842 confirmada; última tentativa em 2026-12-17 15:01 UTC (limite do Instagram). Post pronto para publicação manual."
   }
 ]
