@@ -138,5 +138,19 @@
     ],
     "origem": "novo",
     "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history). Conta 17841444788317842 confirmada; última tentativa em 2026-12-17 15:01 UTC (limite do Instagram). Post pronto para publicação manual."
+  },
+  {
+    "data": "2026-12-26",
+    "tipo": "conteudo",
+    "formato": "imagem",
+    "layout": "pergunta",
+    "identidade": "dados",
+    "pilar": "Tendências e IA na educação",
+    "titulo": "Onde a IA mais ajudaria a sua secretaria em 2027?",
+    "arquivos": [
+      "posts/2026-12-26.jpg"
+    ],
+    "origem": "novo",
+    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history). Conta 17841444788317842 confirmada; última tentativa em 2026-12-17 15:01 UTC (limite do Instagram). Post pronto para publicação manual."
   }
 ]

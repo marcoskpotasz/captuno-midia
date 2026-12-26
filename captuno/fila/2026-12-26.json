@@ -1,0 +1,18 @@
+{
+  "tipo": "conteudo",
+  "formato": "imagem",
+  "layout": "pergunta",
+  "identidade": "dados",
+  "pilar": "Tendências e IA na educação",
+  "chip": "IA na secretaria",
+  "title": "Onde a <em>IA</em> mais ajudaria a sua secretaria em 2027?",
+  "subtitle": "Cada opção resolve um gargalo diferente. Na legenda, explicamos qual.",
+  "opcoes": [
+    "Responder famílias no WhatsApp",
+    "Escrever comunicados aos pais",
+    "Organizar contatos e follow-up",
+    "Montar relatórios da captação"
+  ],
+  "caption": "Janeiro é quando a secretaria mais recebe mensagens. Vale decidir agora onde a IA entra, e onde não entra.\n\nCada alternativa resolve um gargalo diferente:\n\nA) WhatsApp: tira dúvidas frequentes (turno, horário, documentos) a qualquer hora e passa para uma pessoa o que pede conversa de verdade, como valores, bolsas e casos delicados.\nB) Comunicados: acelera o primeiro rascunho. A revisão final continua humana, porque o tom com os pais é da escola.\nC) Contatos e follow-up: lembra quem visitou e não voltou, quem pediu proposta, quem sumiu. É aqui que muita matrícula se perde em silêncio.\nD) Relatórios: transforma planilhas soltas em uma visão semanal de contatos, visitas e matrículas.\n\nAntes de escolher qualquer ferramenta, uma regra: nome, telefone e informações de alunos e responsáveis são dados pessoais protegidos pela LGPD (Lei 13.709/2018), e dados de crianças e adolescentes exigem cuidado redobrado (art. 14). Pergunte ao fornecedor onde os dados ficam e quem tem acesso.\n\nComece por um ponto só, meça por um mês e só depois amplie.\n\nE na sua escola: A, B, C ou D? Conta nos comentários.\n\nFonte: Lei Geral de Proteção de Dados (Lei 13.709/2018), art. 14 (planalto.gov.br).\n\n#gestaoescolar #inteligenciaartificial #secretariaescolar #escolaparticular #captacaodealunos #lgpd",
+  "alt_text": "Arte escura em estilo de dados com a pergunta “Onde a IA mais ajudaria a sua secretaria em 2027?” e quatro alternativas: WhatsApp, comunicados aos pais, contatos e follow-up, relatórios da captação."
+}
