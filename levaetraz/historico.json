@@ -400,5 +400,17 @@
     "title": "Vai organizar o grupo? Acerte <em>quatro combinados</em> antes",
     "arquivo": "posts/2026-12-26-combinados-do-grupo.jpg",
     "media_id": "18659939689059713"
+  },
+  {
+    "data": "2026-12-27",
+    "dia_semana": "domingo",
+    "tipo": "foto",
+    "pilar": "turismo",
+    "layout": "so_foto",
+    "tema": null,
+    "foto": "fotos/van-cabine-motorista.jpg",
+    "title": null,
+    "arquivo": "posts/2026-12-27-pronto-para-a-estrada.jpg",
+    "media_id": "17997057452858601"
   }
 ]
