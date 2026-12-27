@@ -152,5 +152,20 @@
     ],
     "origem": "novo",
     "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history). Conta 17841444788317842 confirmada; última tentativa em 2026-12-17 15:01 UTC (limite do Instagram). Post pronto para publicação manual."
+  },
+  {
+    "data": "2026-12-27",
+    "tipo": "conteudo",
+    "formato": "imagem",
+    "layout": "lista",
+    "identidade": "violeta",
+    "pilar": "Marketing educacional",
+    "titulo": "Procure a sua escola como uma família faria",
+    "arquivos": [
+      "posts/2026-12-27.jpg"
+    ],
+    "origem": "novo",
+    "media_id": null,
+    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history). Conta 17841444788317842 confirmada; última tentativa em 2026-12-17 15:01 UTC (limite do Instagram). Post pronto para publicação manual."
   }
 ]
