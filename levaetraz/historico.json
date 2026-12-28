@@ -412,5 +412,17 @@
     "title": null,
     "arquivo": "posts/2026-12-27-pronto-para-a-estrada.jpg",
     "media_id": "17997057452858601"
+  },
+  {
+    "data": "2026-12-28",
+    "dia_semana": "segunda",
+    "tipo": "conteudo",
+    "pilar": "familia",
+    "layout": "carrossel",
+    "tema": "laranja",
+    "foto": "fotos/van-interior-corredor.jpg",
+    "title": "Passeio de um dia com a família: <em>qual destino escolher?</em>",
+    "arquivo": "posts/2026-12-28-passeio-de-um-dia-em-familia.json",
+    "media_id": "18124349420044770"
   }
 ]
