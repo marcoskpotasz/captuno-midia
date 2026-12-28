@@ -1,0 +1,23 @@
+{
+  "tipo": "conteudo",
+  "pilar": "familia",
+  "layout": "carrossel",
+  "tema": "laranja",
+  "tema_slides": "laranja",
+  "posicao_texto": "base",
+  "chip": "Guia de férias em família",
+  "title": "Passeio de um dia com a família: <em>qual destino escolher?</em>",
+  "subtitle": "Cinco critérios para acertar no bate-volta das férias de janeiro.",
+  "foto": "fotos/van-interior-corredor.jpg",
+  "slides": [
+    {"title": "Estrada que caiba no dia", "text": "Para ir e voltar no mesmo dia, prefira destinos a poucas horas de São Paulo. Sobra tempo para aproveitar sem chegar exausto."},
+    {"title": "Estrutura para todas as idades", "text": "Banheiro por perto, sombra, lugar para sentar e caminhos fáceis para os avós. Vale conferir antes de fechar o destino."},
+    {"title": "Saída cedo, volta combinada", "text": "Sair cedo evita o calor e o trânsito. Defina também o horário de volta, antes que as crianças e os mais velhos fiquem cansados."},
+    {"title": "Um plano B para a chuva", "text": "No verão, o tempo pode virar à tarde. Tenha em mente uma opção coberta perto do destino, como um museu, um mercado ou um restaurante."},
+    {"title": "Pense na volta desde a ida", "text": "Depois de um dia cheio, quem dirige volta cansado. Combine revezamento ou deixe a direção com um motorista profissional."}
+  ],
+  "cta": "Salve para planejar o próximo passeio",
+  "cta_sub": "Vai levar a família toda? Fale com a gente pelo link da bio.",
+  "caption": "Férias de janeiro chegando e a família quer um passeio de um dia. Qual destino escolher?\n\nCinco critérios que ajudam a decidir:\n1. Estrada que caiba no dia: destinos a poucas horas de São Paulo deixam tempo para aproveitar.\n2. Estrutura para todas as idades: banheiro, sombra, lugar para sentar e caminhos fáceis para os avós.\n3. Saída cedo e horário de volta combinado antes de todo mundo ficar cansado.\n4. Um plano B coberto perto do destino, caso a chuva de verão apareça.\n5. Pensar na volta desde a ida: quem dirige depois de um dia cheio volta cansado. Revezamento ou motorista profissional resolvem.\n\nSalve este post e compartilhe com quem está organizando o passeio da família.\n\nLeva e Traz Transporte, viagens em família e em grupo saindo de São Paulo desde 1997.\n\n#levaetraz #saopaulo #viagememfamilia #feriasdejaneiro #batevolta #passeiocomcriancas #vancommotorista",
+  "alt_text": "Carrossel da Leva e Traz Transporte. Capa com foto do interior de uma van com fileiras de poltronas e TV ao fundo, e o título: Passeio de um dia com a família: qual destino escolher? Slides seguintes, numerados: 1, estrada que caiba no dia; 2, estrutura para todas as idades; 3, saída cedo, volta combinada; 4, um plano B para a chuva; 5, pense na volta desde a ida. Slide final com a chamada: salve para planejar o próximo passeio."
+}
