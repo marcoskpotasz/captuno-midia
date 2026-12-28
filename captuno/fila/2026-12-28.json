@@ -1,0 +1,44 @@
+{
+  "tipo": "conteudo",
+  "formato": "carrossel",
+  "layout": "guia",
+  "identidade": "noite",
+  "pilar": "Gestão e dados",
+  "chip": "Gestão e dados",
+  "title": "Previsão de turmas 2027: <em>como montar</em> em 5 passos",
+  "subtitle": "Uma planilha simples para saber, ainda em janeiro, quais turmas vão fechar e onde focar a captação.",
+  "slides": [
+    {
+      "kicker": "Passo 1",
+      "title": "Liste a capacidade de cada turma",
+      "text": "Uma linha por turma de 2027, com o número máximo de alunos que a sala e a equipe comportam. É o teto da sua conta."
+    },
+    {
+      "kicker": "Passo 2",
+      "title": "Some quem já está garantido",
+      "text": "Rematrículas confirmadas e matrículas novas assinadas. Só entra o que tem contrato, não promessa."
+    },
+    {
+      "kicker": "Passo 3",
+      "title": "Separe os que ainda não responderam",
+      "text": "Alunos de 2026 sem rematrícula ficam numa coluna à parte, com nome do responsável e data do último contato."
+    },
+    {
+      "kicker": "Passo 4",
+      "title": "Conte as famílias em negociação",
+      "text": "Quem visitou ou pediu proposta e ainda não decidiu. Anote a turma de interesse e o próximo passo combinado."
+    },
+    {
+      "kicker": "Passo 5",
+      "title": "Calcule as vagas e decida o foco",
+      "text": "Capacidade menos garantidos = vagas abertas. As turmas com mais vagas recebem primeiro o esforço de captação."
+    },
+    {
+      "kicker": "Rotina",
+      "title": "Atualize toda segunda-feira",
+      "text": "Dez minutos por semana mostram cedo qual turma está atrasada, a tempo de agir antes do início das aulas."
+    }
+  ],
+  "caption": "Qual turma da sua escola ainda tem vaga para 2027? Se a resposta depende de \"acho que\", vale montar uma previsão de turmas nesta semana.\n\nNão precisa de sistema caro. Uma planilha com uma linha por turma e cinco colunas já resolve: capacidade, garantidos, rematrículas pendentes, famílias em negociação e vagas abertas.\n\nAlguns cuidados que fazem a diferença:\n\n→ Garantido é só o que tem contrato assinado. Matrícula \"quase certa\" fica na coluna de negociação.\n→ A coluna de pendentes vira a lista de ligações da secretaria. Cada nome ali é uma conversa a ter antes de fevereiro.\n→ Em negociação, anote sempre o próximo passo e a data. Família sem próximo passo costuma esfriar.\n→ Compare turmas, não só o total da escola. Uma escola pode parecer cheia no geral e ter uma turma de Infantil quase vazia.\n\nCom a planilha pronta, a pergunta deixa de ser \"precisamos de mais alunos\" e passa a ser \"precisamos de famílias para o 1º ano da tarde\". Isso muda onde investir a divulgação, o que falar nos anúncios e para quem a secretaria liga primeiro.\n\nA sua escola já acompanha as vagas por turma ou só pelo total? Conta nos comentários. E salve para montar a sua planilha.\n\n#gestaoescolar #captacaodealunos #escolaparticular #matriculas2027 #rematricula #dadosnaeducacao",
+  "alt_text": "Carrossel em fundo escuro: Previsão de turmas 2027 em 5 passos — capacidade, alunos garantidos, rematrículas pendentes, famílias em negociação e cálculo de vagas, com atualização semanal."
+}
