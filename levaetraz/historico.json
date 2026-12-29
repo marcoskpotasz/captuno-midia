@@ -424,5 +424,17 @@
     "title": "Passeio de um dia com a família: <em>qual destino escolher?</em>",
     "arquivo": "posts/2026-12-28-passeio-de-um-dia-em-familia.json",
     "media_id": "18124349420044770"
+  },
+  {
+    "data": "2026-12-29",
+    "dia_semana": "terca",
+    "tipo": "servico",
+    "pilar": "turismo",
+    "layout": "mosaico",
+    "tema": "azul",
+    "foto": "fotos/micro-onibus-externo-logo.jpg, fotos/van-externo-logo-lateral.jpg, fotos/van-poltronas-couro.jpg",
+    "title": "Excursão de janeiro:<br>o grupo escolhe, <em>a gente dirige</em>",
+    "arquivo": "posts/2026-12-29-excursao-de-janeiro.jpg",
+    "media_id": "18153367150568099"
   }
 ]
