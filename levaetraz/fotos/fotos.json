@@ -10,5 +10,6 @@
   {"arquivo": "van-interior-corredor.jpg", "descricao": "Interior de van com fileiras de poltronas e TV ao fundo", "usar_em": ["turismo", "corporativo"], "posicao": "center center"},
   {"arquivo": "van-cabine-motorista.jpg", "descricao": "Cabine do motorista de van, painel e volante", "usar_em": ["corporativo", "turismo", "conteudo_seguranca"], "posicao": "center center"},
   {"arquivo": "van-escolar-interior-1.jpg", "descricao": "Interior de van com faixa amarela de transporte escolar", "usar_em": ["gestao_escolar"], "posicao": "center center"},
-  {"arquivo": "van-escolar-interior-2.jpg", "descricao": "Interior de van com faixa amarela de transporte escolar, porta lateral aberta", "usar_em": ["gestao_escolar"], "posicao": "center center"}
+  {"arquivo": "van-escolar-interior-2.jpg", "descricao": "Interior de van com faixa amarela de transporte escolar, porta lateral aberta", "usar_em": ["gestao_escolar"], "posicao": "center center"},
+  {"arquivo": "van-externo-logo-lateral.jpg", "descricao": "Van preta com o logo Leva e Traz na porta, estacionada na rua (recorte de frota-vans-externo.jpg, sem a van escolar)", "usar_em": ["corporativo", "turismo", "institucional"], "posicao": "center center"}
 ]
