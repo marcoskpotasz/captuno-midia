@@ -189,5 +189,25 @@
     "origem": "novo",
     "media_id": null,
     "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history). Conta 17841444788317842 confirmada; última tentativa em 2026-12-17 15:01 UTC (limite do Instagram). Post pronto para publicação manual."
+  },
+  {
+    "data": "2026-12-29",
+    "tipo": "conteudo",
+    "formato": "carrossel",
+    "layout": "guia",
+    "identidade": "calendario",
+    "pilar": "Captação de matrículas",
+    "titulo": "Janeiro em 4 semanas: uma missão por semana",
+    "arquivos": [
+      "instagram/dezembro/P23-1.jpg",
+      "instagram/dezembro/P23-2.jpg",
+      "instagram/dezembro/P23-3.jpg",
+      "instagram/dezembro/P23-4.jpg",
+      "instagram/dezembro/P23-5.jpg",
+      "instagram/dezembro/P23-6.jpg"
+    ],
+    "origem": "calendario",
+    "media_id": null,
+    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history). Conta 17841444788317842 confirmada; última tentativa em 2026-12-17 15:01 UTC (limite do Instagram). Item P23 do instagram/calendario.json, pronto para publicação manual."
   }
 ]
