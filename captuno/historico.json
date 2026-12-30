@@ -209,5 +209,21 @@
     "origem": "calendario",
     "media_id": null,
     "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history). Conta 17841444788317842 confirmada; última tentativa em 2026-12-17 15:01 UTC (limite do Instagram). Item P23 do instagram/calendario.json, pronto para publicação manual."
+  },
+  {
+    "data": "2026-12-30",
+    "tipo": "conteudo",
+    "formato": "video",
+    "layout": "dica_rapida",
+    "identidade": "lima",
+    "pilar": "Retenção e rematrícula",
+    "titulo": "Família nova: 3 contatos que seguram a matrícula",
+    "arquivos": [
+      "captuno/posts/2026-12-30.mp4",
+      "captuno/posts/2026-12-30-capa.jpg"
+    ],
+    "origem": "novo",
+    "media_id": null,
+    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history/upload_files). Conta 17841444788317842 confirmada; última tentativa em 2026-12-17 15:01 UTC (limite do Instagram). Post pronto para publicação manual."
   }
 ]
