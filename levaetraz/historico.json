@@ -436,5 +436,17 @@
     "title": "Excursão de janeiro:<br>o grupo escolhe, <em>a gente dirige</em>",
     "arquivo": "posts/2026-12-29-excursao-de-janeiro.jpg",
     "media_id": "18153367150568099"
+  },
+  {
+    "data": "2026-12-30",
+    "dia_semana": "quarta",
+    "tipo": "conteudo",
+    "pilar": "seguranca",
+    "layout": "mito_verdade",
+    "tema": "claro",
+    "foto": null,
+    "title": "Viagem curta? A mala pode ir no corredor",
+    "arquivo": "posts/2026-12-30-bagagem-no-corredor.jpg",
+    "media_id": "18120368459609374"
   }
 ]
