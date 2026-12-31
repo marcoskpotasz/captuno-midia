@@ -225,5 +225,26 @@
     "origem": "novo",
     "media_id": null,
     "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history/upload_files). Conta 17841444788317842 confirmada; última tentativa em 2026-12-17 15:01 UTC (limite do Instagram). Post pronto para publicação manual."
+  },
+  {
+    "data": "2026-12-31",
+    "tipo": "servico",
+    "formato": "carrossel",
+    "layout": "problema_solucao",
+    "identidade": "editorial",
+    "pilar": "Gestão e dados",
+    "titulo": "De onde vieram as matrículas de 2026?",
+    "arquivos": [
+      "posts/2026-12-31-1.jpg",
+      "posts/2026-12-31-2.jpg",
+      "posts/2026-12-31-3.jpg",
+      "posts/2026-12-31-4.jpg",
+      "posts/2026-12-31-5.jpg",
+      "posts/2026-12-31-6.jpg",
+      "posts/2026-12-31-7.jpg"
+    ],
+    "origem": "novo",
+    "media_id": null,
+    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history/upload_files). Conta 17841444788317842 confirmada; última tentativa em 2026-12-17 15:01 UTC (limite do Instagram). Post pronto para publicação manual."
   }
 ]
