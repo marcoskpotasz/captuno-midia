@@ -448,5 +448,17 @@
     "title": "Viagem curta? A mala pode ir no corredor",
     "arquivo": "posts/2026-12-30-bagagem-no-corredor.jpg",
     "media_id": "18120368459609374"
+  },
+  {
+    "data": "2026-12-31",
+    "dia_semana": "quinta",
+    "tipo": "foto",
+    "pilar": "familia",
+    "layout": "so_foto",
+    "tema": null,
+    "foto": "fotos/onibus-interior-poltronas-logo.jpg",
+    "title": null,
+    "arquivo": "posts/2026-12-31-ultima-noite-do-ano.jpg",
+    "media_id": "18107176661538874"
   }
 ]
