@@ -1,0 +1,40 @@
+{
+  "tipo": "conteudo",
+  "formato": "carrossel",
+  "layout": "checklist",
+  "identidade": "grade",
+  "pilar": "Atendimento e WhatsApp",
+  "chip": "Atendimento",
+  "title": "5 ajustes no <em>WhatsApp Business</em> da escola para janeiro",
+  "subtitle": "Recursos gratuitos do próprio app que quase toda secretaria deixa desligados.",
+  "slides": [
+    {
+      "kicker": "Ajuste 1",
+      "title": "Perfil comercial completo",
+      "text": "Endereço, horário de atendimento, site e e-mail preenchidos. A família confere antes de perguntar e chega à conversa já informada."
+    },
+    {
+      "kicker": "Ajuste 2",
+      "title": "Mensagem de saudação",
+      "text": "Vai sozinha para quem chama pela primeira vez. Diga o que a família pode pedir por ali e em quanto tempo a secretaria responde."
+    },
+    {
+      "kicker": "Ajuste 3",
+      "title": "Ausência fora do horário",
+      "text": "Agende para fora do expediente: avise quando a equipe volta e já peça o nome e a série da criança para adiantar o retorno."
+    },
+    {
+      "kicker": "Ajuste 4",
+      "title": "Respostas rápidas",
+      "text": "Salve valores, documentos da matrícula e o convite para a visita. Digite / na conversa e a mensagem aparece pronta para editar."
+    },
+    {
+      "kicker": "Ajuste 5",
+      "title": "Etiquetas por etapa",
+      "text": "Novo contato, visita agendada, proposta enviada, matriculado. Em janeiro, nenhuma família fica esquecida no meio da lista."
+    }
+  ],
+  "fonte": "Central de Ajuda do WhatsApp (faq.whatsapp.com)",
+  "caption": "Janeiro é o mês em que o WhatsApp da escola mais toca. E é também quando a secretaria tem menos tempo para responder com calma.\n\nAntes de pensar em ferramenta nova, vale olhar o que o próprio WhatsApp Business já oferece de graça. Cinco recursos que resolvem boa parte do caos:\n\n→ Perfil completo: com horário de atendimento cadastrado, dá para programar a mensagem de ausência só para fora do expediente.\n→ Saudação: a primeira impressão da família deixa de depender de quem está com o celular.\n→ Ausência: quem chama às 22h recebe um retorno na hora e já adianta os dados da criança.\n→ Respostas rápidas: o app guarda até 50 atalhos. Valores, documentos e convite para visita não precisam ser digitados de novo a cada conversa.\n→ Etiquetas: até 20 por conta. Uma por etapa do funil já basta para saber quem está esperando retorno.\n\nUm cuidado: mensagem automática não substitui a resposta de uma pessoa. Ela ganha tempo e organiza a fila, mas a família ainda precisa de alguém que conduza a conversa.\n\nFonte: Central de Ajuda do WhatsApp (faq.whatsapp.com), artigos sobre respostas rápidas, mensagens de ausência e etiquetas.\n\nSalve e mande para quem cuida do atendimento da sua escola.\n\n#gestaoescolar #atendimentoescolar #secretariaescolar #whatsappbusiness #escolaparticular #matriculas2027",
+  "alt_text": "Carrossel em fundo lilás: 5 ajustes no WhatsApp Business da escola para janeiro — perfil completo, mensagem de saudação, ausência fora do horário, respostas rápidas e etiquetas por etapa."
+}
