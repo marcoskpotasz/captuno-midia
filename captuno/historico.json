@@ -246,5 +246,26 @@
     "origem": "novo",
     "media_id": null,
     "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history/upload_files). Conta 17841444788317842 confirmada; última tentativa em 2026-12-17 15:01 UTC (limite do Instagram). Post pronto para publicação manual."
+  },
+  {
+    "data": "2027-01-01",
+    "tipo": "conteudo",
+    "formato": "carrossel",
+    "layout": "checklist",
+    "identidade": "grade",
+    "pilar": "Atendimento e WhatsApp",
+    "titulo": "5 ajustes no WhatsApp Business da escola para janeiro",
+    "arquivos": [
+      "posts/2027-01-01-1.jpg",
+      "posts/2027-01-01-2.jpg",
+      "posts/2027-01-01-3.jpg",
+      "posts/2027-01-01-4.jpg",
+      "posts/2027-01-01-5.jpg",
+      "posts/2027-01-01-6.jpg",
+      "posts/2027-01-01-7.jpg"
+    ],
+    "origem": "novo",
+    "media_id": null,
+    "erro": "não publicado: a ferramenta execute_action do Windsor.ai não carregou nesta sessão após 3 tentativas (RefreshMcpTools incluído; só leitura/list_actions/get_action_history/upload_files). Conta 17841444788317842 confirmada; última tentativa na conta em 2026-12-17 15:01 UTC (limite do Instagram). Post pronto para publicação manual; legenda em captuno/fila/2027-01-01.json."
   }
 ]
