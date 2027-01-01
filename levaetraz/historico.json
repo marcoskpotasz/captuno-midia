@@ -460,5 +460,17 @@
     "title": null,
     "arquivo": "posts/2026-12-31-ultima-noite-do-ano.jpg",
     "media_id": "18107176661538874"
+  },
+  {
+    "data": "2027-01-01",
+    "dia_semana": "sexta",
+    "tipo": "servico",
+    "pilar": "corporativo",
+    "layout": "foto",
+    "tema": "marinho",
+    "foto": "fotos/van-executiva-interior-tv.jpg",
+    "title": "A reunião das 8h começa <em>com todo mundo</em>",
+    "arquivo": "posts/2027-01-01-reuniao-das-8h.jpg",
+    "media_id": "18126489674071478"
   }
 ]
